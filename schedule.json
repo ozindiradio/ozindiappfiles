@@ -1,0 +1,99 @@
+[
+  {
+    "day": "Monday",
+    "shows": [
+      { "time": "12AM - 6AM",   "title": "OzInDi Up Late",            "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",   "title": "Morning Madness",           "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 3PM",   "title": "OzInDi Prime Time",         "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "3PM - 4PM",    "title": "Vintage Oz Afternoons",     "description": "The Best of Australian Vintage Music from 90's and 2000's" },
+      { "time": "4PM - 6PM",    "title": "Big Sound 2025 Presents",   "description": "Showcasing This Years Big Sound 2025 Artists" },
+      { "time": "6PM - 8PM",    "title": "OzInDi Nu Noize",           "description": "All The Newest Australian Independent Music From Around The Country" },
+      { "time": "8PM - 10PM",   "title": "All Indie Pop",             "description": "Dance To The Newest Independent Pop From Around Australia" },
+      { "time": "10PM - 11PM",  "title": "All Aussie Hip Hop",        "description": "Check Out The Newest Independent Hip Hop From Around Australia" },
+      { "time": "11PM - 12AM",  "title": "OzInDi Wind Down",          "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Tuesday",
+    "shows": [
+      { "time": "12AM - 6AM",   "title": "OzInDi Up Late",            "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",   "title": "Morning Madness",           "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 3PM",   "title": "OzInDi Prime Time",         "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "3PM - 4PM",    "title": "Vintage Oz Afternoons",     "description": "The Best of Australian Vintage Music from 90's and 2000's" },
+      { "time": "4PM - 5PM",    "title": "Big Sound 2025 Presents",   "description": "Showcasing This Years Big Sound 2025 Artists" },
+      { "time": "5PM - 6PM",    "title": "All Indie Rock",            "description": "The Newest Independent Rock From Around Australia" },
+      { "time": "6PM - 8PM",    "title": "OzInDi Nu Noize",           "description": "All The Newest Australian Independent Music From Around The Country" },
+      { "time": "8PM - 10PM",   "title": "OzInDi Alternative",        "description": "Smash Out The Newest Alternative Tunes From Around Australia" },
+      { "time": "10PM - 11PM",  "title": "OzInDi Metal National",     "description": "Mosh Crazy To The Newest Metal Tracks From The Country" },
+      { "time": "11PM - 12AM",  "title": "OzInDi Wind Down",          "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Wednesday",
+    "shows": [
+      { "time": "12AM - 6AM",   "title": "OzInDi Up Late",            "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",   "title": "Morning Madness",           "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 3PM",   "title": "OzInDi Prime Time",         "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "3PM - 4PM",    "title": "Vintage Oz Afternoons",     "description": "The Best of Australian Vintage Music from 90's and 2000's" },
+      { "time": "4PM - 5PM",    "title": "Big Sound 2025 Presents",   "description": "Showcasing This Years Big Sound 2025 Artists" },
+      { "time": "5PM - 6PM",    "title": "All Indie Pop",             "description": "Dance To The Newest Independent Pop From Around Australia" },
+      { "time": "6PM - 8PM",    "title": "OzInDi Nu Noize",           "description": "All The Newest Australian Independent Music From Around The Country" },
+      { "time": "10PM - 11PM",  "title": "All Aussie Hip Hop",        "description": "Check Out The Newest Independent Hip Hop From Around Australia" },
+      { "time": "11PM - 12AM",  "title": "OzInDi Wind Down",          "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Thursday",
+    "shows": [
+      { "time": "12AM - 6AM",     "title": "OzInDi Up Late",          "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",     "title": "Morning Madness",         "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 4PM",     "title": "OzInDi Prime Time",       "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "4PM - 5PM",      "title": "Vintage Oz Afternoons",   "description": "The Best of Australian Vintage Music from 90's and 2000's" },
+      { "time": "5PM - 6:30PM",   "title": "Live and Exclusive",       "description": "Listen Live To Baz And Deveski. Live from OzInDi HQ" },
+      { "time": "6:30PM - 8PM",   "title": "OzInDi Nu Noize",         "description": "All The Newest Australian Independent Music From Around The Country" },
+      { "time": "8PM - 10PM",     "title": "OzInDi Alternative",      "description": "Smash Out To The Newest Alternative Tunes From Around Australia" },
+      { "time": "10PM - 11PM",    "title": "OzInDi Metal National",   "description": "Mosh Crazy To The Newest Metal Tracks From The Country" },
+      { "time": "11PM - 12AM",    "title": "OzInDi Wind Down",        "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Friday",
+    "shows": [
+      { "time": "12AM - 6AM",     "title": "OzInDi Up Late",          "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",     "title": "Morning Madness",         "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 1PM",     "title": "OzInDi Prime Time",       "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "1PM - 2:30PM",   "title": "All Indie Rock",          "description": "The Newest Independent Rock From Around Australia" },
+      { "time": "2:30PM - 6:30PM","title": "OzInDi RnB Friday",       "description": "Your Friday Is Now Amazing With The Newest RNB Tracks From Around Australia" },
+      { "time": "6:30PM - 8PM",   "title": "OzInDi Nu Noize",         "description": "All The Newest Australian Independent Music From Around The Country" },
+      { "time": "8PM - 10PM",     "title": "All Indie Pop",           "description": "Dance To The Newest Independent Pop From Around Australia" },
+      { "time": "10PM - 12AM",    "title": "OzInDi Wind Down",        "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Saturday",
+    "shows": [
+      { "time": "12AM - 6AM",   "title": "OzInDi Up Late",            "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",   "title": "Morning Madness",           "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 12PM",  "title": "OzInDi Prime Time",         "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "12PM - 2PM",   "title": "OzInDi North QLD",          "description": "Showcasing The Best Talent From All Around North Queensland" },
+      { "time": "2PM - 5PM",    "title": "The Weekend Chill",         "description": "The Very Best Of Folk Acoustic Music From Around Australia" },
+      { "time": "5PM - 8PM",    "title": "OzInDi RnB Saturday",       "description": "Your Saturday Is Now Amazing With The Newest RNB Tracks From Around Australia" },
+      { "time": "8PM - 10PM",   "title": "All Indie Pop",             "description": "Dance To The Newest Independent Pop From Around Australia" },
+      { "time": "10PM - 12AM",  "title": "OzInDi Wind Down",          "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  },
+  {
+    "day": "Sunday",
+    "shows": [
+      { "time": "12AM - 6AM",   "title": "OzInDi Up Late",            "description": "The Very Best Of Australian EDM and House All Night" },
+      { "time": "6AM - 10AM",   "title": "Morning Madness",           "description": "Start Your Morning With Indie Pop and Rock On Morning Madness" },
+      { "time": "10AM - 12PM",  "title": "OzInDi Prime Time",         "description": "Non Stop Australian Independent Music. Request Tracks on ozindiradio.com.au" },
+      { "time": "12PM - 2PM",   "title": "Vintage Oz Afternoons",     "description": "The Best of Australian Vintage Music from 90's and 2000's" },
+      { "time": "2PM - 5PM",    "title": "The Weekend Chill",         "description": "The Very Best Of Folk Acoustic Music From Around Australia" },
+      { "time": "5PM - 6:30PM", "title": "Live and Exclusive",        "description": "Listen Live To Baz And Deveski. Live from OzInDi HQ" },
+      { "time": "6:30PM - 9PM", "title": "All Indie Rock",            "description": "The Newest Independent Rock From Around Australia" },
+      { "time": "9PM - 11PM",   "title": "OzInDi Alternative",        "description": "Smash Out The Newest Alternative Tunes From Around Australia" },
+      { "time": "11PM - 12AM",  "title": "OzInDi Wind Down",          "description": "Finish Your Day with EDM/House Chill From 11pm" }
+    ]
+  }
+]
